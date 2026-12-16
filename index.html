@@ -1,173 +1,78 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio Website</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#ffffff">
+  <title>Sanket Gondge | Frontend Developer</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
+  <header class="header">
+    <a href="#about" class="logo"><span>Sanket Gondge</span></a>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li><li><a href="#skills">Skills</a></li><li><a href="#projects">Projects</a></li><li><a href="#contact">Contact</a></li>
+    </ul>
+    <i class="fa-solid fa-bars" id="menu-icons" aria-label="Toggle navigation" role="button" tabindex="0"></i>
+    <button class="visit-btn" type="button"><i class="fa-brands fa-github"></i> Visit GitHub</button>
+  </header>
 
-    <header class="header">
-        <a href="#" class="logo"><span>Sanket Gondge</span></a>
-        <ul class="nav-links">
-            <li><a href="#about">About</a></li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
-        
-        <i class="fa-notdog fa-solid fa-bars" id="menu-icons"></i>
-
-        <button class="visit-btn">Visit GitHub</button>
-    </header>
-
+  <main>
     <section id="about" class="about">
-        <div class="about-container">
-            <img src="Image.jpeg" alt="">
-
-            <div class="info-box">
-
-                <div class="text">
-                    <h3>Hi , I'm</h3>
-                    <h1>Sanket Gondge</h1>
-                    <span>Frontend developer</span>
-                </div>
-
-                <div class="btn-group">
-                    <a href="C:\Users\Sanket\Downloads\Sanket_Gondge_Resume_Improved(1).docx" download class="btn">Download CV</a>
-                    <div class="btn">Contact</div>
-                </div>
-
-                <div class="socials">
-                    <i class="fa-brands fa-github"></i>
-                    <i class="fa-brands fa-linkedin"></i>
-                </div>
-
-            </div>
+      <div class="about-container">
+        <img src="Image.jpeg" alt="Portrait of Sanket Gondge">
+        <div class="info-box">
+          <div class="text"><h3>Hi, I'm</h3><h1>Sanket Gondge</h1><span>Frontend developer</span></div>
+          <div class="btn-group">
+            <a href="#contact" class="btn">Request my CV <i class="fa-solid fa-arrow-right"></i></a>
+            <a href="#contact" class="btn">Contact me <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+          <div class="socials">
+            <a href="https://github.com/SanketGondge" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          </div>
         </div>
+      </div>
     </section>
 
     <section id="skills" class="skills">
-
-        <h2 class="section-title">Skills</h2>
-
-        <div class="skills-info">
-
-            <div class="grid">
-                <div class="grid-card">
-                    <i class="fa-solid fa-code"></i>
-
-                    <span>Programming Languages </span>
-                    <h3>javascript, typescript,python,java</h3>
-                    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Incidunt, natus!</p>
-                </div>
-
-                <div class="grid-card">
-                    <i class="fa-brands fa-android"></i>
-
-                    <span>Web Technologies</span>
-                    <h3>HTML5, CSS3, SAS, REST API, </h3>
-                    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Incidunt, natus!</p>
-                </div>
-
-                <div class="grid-card">
-                    <i class="fa-solid fa-database"></i>
-
-                    <span>Database</span>
-                    <h3>Mysql, MongoDB, PostgreSQL, SQL lite, Firebase</h3>
-                    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Incidunt, natus!</p>
-                </div>
-
-                <div class="grid-card">
-                    <i class="fa-brands fa-react"></i>
-
-                    <span>Frameworks</span>
-                    <h3>React, Tensorflow, Streamlit, Flask, Fast API, Spring</h3>
-                    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Incidunt, natus!</p>
-                </div>
-            </div>
-
-            <img src="Image.jpeg" alt="">
+      <h2 class="section-title">Skills & toolkit</h2>
+      <div class="skills-info">
+        <div class="grid">
+          <article class="grid-card"><i class="fa-solid fa-code"></i><span>Programming languages</span><h3>JavaScript, TypeScript, Python, Java</h3><p>Building reliable interfaces and applications with clear, maintainable code.</p></article>
+          <article class="grid-card"><i class="fa-brands fa-html5"></i><span>Web technologies</span><h3>HTML5, CSS3, REST APIs</h3><p>Responsive, accessible web experiences from first sketch to final detail.</p></article>
+          <article class="grid-card"><i class="fa-solid fa-database"></i><span>Databases</span><h3>MySQL, MongoDB, PostgreSQL, SQLite, Firebase</h3><p>Working with structured and flexible data across project needs.</p></article>
+          <article class="grid-card"><i class="fa-brands fa-react"></i><span>Frameworks & tools</span><h3>React, TensorFlow, Streamlit, Flask, FastAPI, Spring</h3><p>Choosing the right tools to ship useful, polished software.</p></article>
         </div>
+        <img src="Image.jpeg" alt="Sanket Gondge">
+      </div>
     </section>
 
     <section id="projects" class="projects">
-        <h2 class="section-title">Recent Projects</h2>
-
-        <div class="projects-grid">
-
-            <div class="project-card">
-                <img src="project1.png" alt="">
-                <h3>Project X</h3>
-                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Fugit, vel?</p>
-                <div class="btn-group">
-                   <div  class="btn">Live Demo</div>
-                    <div class="btn">Github repo</div>
-                </div>
-
-                 <div class="project-card">
-                <img src="project2.png" alt="">
-                <h3>Project Y</h3>
-                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Fugit, vel?</p>
-                <div class="btn-group">
-                    <div class="btn">Live Demo</div>
-                    <div class="btn">Github repo</div>
-                </div>
-
-                 <div class="project-card">
-                <img src="project3.png" alt="">
-                <h3>Project Z</h3>
-                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Fugit, vel?</p>
-                <div class="btn-group">
-                    <div class="btn">Live Demo</div>
-                    <div class="btn">Github repo</div>
-                </div>
-
-
-            </div>
-
+      <h2 class="section-title">Selected projects</h2>
+      <div class="projects-toolbar">
+        <label class="project-search"><i class="fa-solid fa-magnifying-glass"></i><input id="project-search" type="search" placeholder="Search projects..." aria-label="Search projects"></label>
+        <div class="filter-chips" aria-label="Filter projects">
+          <button class="filter-chip active" data-filter="all" type="button">All projects</button><button class="filter-chip" data-filter="web" type="button">Web</button><button class="filter-chip" data-filter="ai" type="button">AI & data</button>
         </div>
+      </div>
+      <div class="projects-grid">
+        <article class="project-card" data-category="web"><img src="project1.png" alt="Preview of Project X"><h3>Project X</h3><p>A practical web project focused on a clear, friendly user experience.</p><div class="btn-group"><a class="btn" href="#contact">Live demo <i class="fa-solid fa-arrow-up-right-from-square"></i></a><a class="btn" href="https://github.com/SanketGondge" target="_blank" rel="noopener noreferrer">GitHub <i class="fa-brands fa-github"></i></a></div></article>
+        <article class="project-card" data-category="ai"><img src="project2.png" alt="Preview of Project Y"><h3>Project Y</h3><p>An exploration of data and intelligent tools, designed to make results approachable.</p><div class="btn-group"><a class="btn" href="#contact">Live demo <i class="fa-solid fa-arrow-up-right-from-square"></i></a><a class="btn" href="https://github.com/SanketGondge" target="_blank" rel="noopener noreferrer">GitHub <i class="fa-brands fa-github"></i></a></div></article>
+        <article class="project-card" data-category="web"><img src="project3.png" alt="Preview of Project Z"><h3>Project Z</h3><p>A responsive application bringing useful features together in one place.</p><div class="btn-group"><a class="btn" href="#contact">Live demo <i class="fa-solid fa-arrow-up-right-from-square"></i></a><a class="btn" href="https://github.com/SanketGondge" target="_blank" rel="noopener noreferrer">GitHub <i class="fa-brands fa-github"></i></a></div></article>
+      </div>
     </section>
 
     <section id="contact" class="contact">
-        <div class="input-box">
-
-            <h2 class="section-title">Contact me</h2>
-
-            <div class="input">
-                <input type="text" placeholder="gmail.com">
-                <i class="fa-solid fa-square-envelope"></i>
-            </div>
-
-            <div class="btn">Submit</div>
-        </div>
+      <form class="input-box" id="contact-form">
+        <h2 class="section-title">Let's connect</h2>
+        <label class="input"><input id="contact-email" type="email" placeholder="Your email address" aria-label="Your email address" required><i class="fa-solid fa-envelope"></i></label>
+        <button class="btn" type="submit">Send a note <i class="fa-solid fa-arrow-right"></i></button>
+      </form>
     </section>
-
-    <footer>
-        <ul>
-            <li>
-                <a href="#about">About</a>
-            </li>
-
-            <li>
-                <a href="#skills">Skills</a>
-            </li>
-
-            <li>
-                <a href="#projects">Projects</a>
-            </li>
-
-            <li>
-                <a href="contact">Contact</a>
-            </li>
-        </ul>
-        <p class="copyright">All rights reserved</p>
-    </footer>
-
-
-
-    <script src="script.js"></script>
+  </main>
+  <footer><ul><li><a href="#about">About</a></li><li><a href="#skills">Skills</a></li><li><a href="#projects">Projects</a></li><li><a href="#contact">Contact</a></li></ul><p class="copyright">© 2026 Sanket Gondge</p></footer>
+  <script src="script.js"></script>
 </body>
 </html>
